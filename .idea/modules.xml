@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/java-gym-master.iml" filepath="$PROJECT_DIR$/java-gym-master.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/java-gym-master.iml" filepath="$PROJECT_DIR$/.idea/modules/java-gym-master.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/java-gym-master.main.iml" filepath="$PROJECT_DIR$/.idea/modules/java-gym-master.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/java-gym-master.test.iml" filepath="$PROJECT_DIR$/.idea/modules/java-gym-master.test.iml" />
     </modules>
   </component>
 </project>
